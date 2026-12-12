@@ -1,0 +1,19 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-bg {
+  min-height: 100vh;
+  margin: 0;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("/asset/bgbaja.jpg"); /* sesuaikan path fotomu */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+

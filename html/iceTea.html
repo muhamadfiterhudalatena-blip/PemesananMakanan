@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Icetea — LaperBox</title>
+    <link
+      rel="stylesheet"
+      href="/node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm py-3"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold fs-4 m-0" href="index.html">
+            Laper<span class="text-warning">Box</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="/menuMakanan.html"
+                  >Menu Makanan</a
+                >
+              </li>
+            </ul>
+            <button
+              type="button"
+              id="btnKeranjang"
+              class="btn btn-warning fw-semibold"
+            >
+              Keranjang
+              <span id="badgeKeranjang" class="badge text-bg-dark ms-1">0</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container py-4">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-4">
+            <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+              <img
+                id="fotoProduk"
+                src="/asset/icetea.jpg"
+                alt="Icetea"
+                class="w-100"
+                style="height: 300px; object-fit: cover"
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <h2 id="namaProduk" class="h4 fw-bold mb-2">Icetea</h2>
+            <p class="text-muted small mb-3">Terjual 10</p>
+
+            <div
+              id="hargaSatuan"
+              data-harga="18000"
+              class="h3 fw-bold text-dark mb-1"
+            >
+              Rp18.000
+            </div>
+
+            <p class="small fw-semibold mb-2 mt-3">Pilih paket promo:</p>
+            <div id="groupPaket" class="d-flex flex-wrap gap-2">
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm paket-btn active"
+                data-paket="Hot"
+                data-harga="18000"
+              >
+                Hot
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline-success btn-sm paket-btn"
+                data-paket="Ice"
+                data-harga="18000"
+              >
+                Ice
+              </button>
+            </div>
+          </div>
+
+          <!-- Kanan: Atur Jumlah dan Catatan -->
+          <div class="col-lg-3">
+            <div class="card border shadow-sm rounded-3 p-3 bg-white">
+              <h3 class="h6 fw-bold mb-3">Atur jumlah dan catatan</h3>
+
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <img
+                  id="fotoMini"
+                  src="/asset/icetea.jpg"
+                  alt="Icetea"
+                  class="rounded"
+                  style="width: 44px; height: 44px; object-fit: cover"
+                />
+                <div id="paketTerpilih" class="small fw-semibold text-truncate">
+                  Hot
+                </div>
+              </div>
+
+              <div
+                class="d-flex align-items-center justify-content-between gap-2 mb-3"
+              >
+                <div class="input-group input-group-sm" style="width: 105px">
+                  <button
+                    type="button"
+                    id="btnMinus"
+                    class="btn btn-outline-secondary"
+                  >
+                    -
+                  </button>
+                  <input
+                    type="number"
+                    id="inputJumlah"
+                    class="form-control text-center"
+                    value="1"
+                    min="1"
+                    max="15"
+                    aria-label="Jumlah barang"
+                  />
+                  <button
+                    type="button"
+                    id="btnPlus"
+                    class="btn btn-outline-secondary"
+                  >
+                    +
+                  </button>
+                </div>
+                <span class="small text-muted"
+                  >Stok: <strong id="stokProduk">15</strong></span
+                >
+              </div>
+
+              <div class="mb-3">
+                <input
+                  type="text"
+                  id="inputCatatan"
+                  class="form-control form-control-sm"
+                  placeholder="Catatan (opsional)"
+                  aria-label="Catatan"
+                />
+              </div>
+
+              <div
+                class="d-flex justify-content-between align-items-baseline mb-3"
+              >
+                <span class="small text-muted">Subtotal</span>
+                <span id="subtotalTampil" class="fw-bold fs-6">Rp18.000</span>
+              </div>
+
+              <div class="d-grid gap-2">
+                <button
+                  type="button"
+                  id="btnTambahKeranjang"
+                  class="btn btn-success btn-sm fw-semibold py-2"
+                >
+                  + Keranjang
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="/node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <script src="/js/index.js"></script>
+  </body>
+</html>

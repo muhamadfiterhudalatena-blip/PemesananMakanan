@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keranjang — LaperBox</title>
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body class="bg-light">
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm py-3"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold fs-4 m-0" href="index.html">
+            Laper<span class="text-warning">Box</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="menuMakanan.html">Menu Makanan</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="keranjang.html">Keranjang</a>
+              </li>
+            </ul>
+
+            <a
+              href="keranjang.html"
+              id="btnKeranjang"
+              class="btn btn-warning fw-semibold rounded-pill px-3 shadow-sm"
+            >
+              Keranjang
+              <span id="badgeKeranjang" class="badge text-bg-dark ms-1">0</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-4"
+        >
+          <div>
+            <span class="badge text-bg-success mb-2">LaperBox</span>
+            <h1 class="h3 fw-bold mb-1">Keranjang Belanja</h1>
+            <p class="text-muted small mb-0">
+              Periksa kembali menu, jumlah, dan catatan sebelum memesan.
+            </p>
+          </div>
+          <a
+            href="menuMakanan.html"
+            class="btn btn-outline-success btn-sm fw-semibold rounded-pill px-3 align-self-start align-self-sm-auto"
+          >
+            + Tambah Menu
+          </a>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <!-- Kolom Kiri: Daftar Item Keranjang -->
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-4 bg-white">
+              <div
+                class="card-header bg-white border-bottom d-flex justify-content-between align-items-center py-3 px-4 rounded-top-4"
+              >
+                <h2 class="h6 fw-bold mb-0">Daftar Pesanan</h2>
+                <button
+                  type="button"
+                  id="btnKosongkanKeranjang"
+                  class="btn btn-outline-danger btn-sm rounded-pill px-3"
+                >
+                  Kosongkan
+                </button>
+              </div>
+
+              <div class="card-body px-4 py-2" id="daftarKeranjangMenu">
+                <p class="text-muted text-center my-4">
+                  Belum ada item di keranjang.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Ringkasan & Form Pemesanan -->
+          <div class="col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+              <h2 class="h6 fw-bold mb-3">Ringkasan Pembayaran</h2>
+
+              <form id="formCheckout" novalidate>
+                <div class="mb-3">
+                  <label
+                    for="inputNamaPemesan"
+                    class="form-label small fw-semibold"
+                    >Nama Pemesan</label
+                  >
+                  <input
+                    type="text"
+                    id="inputNamaPemesan"
+                    class="form-control form-control-sm"
+                    placeholder="Contoh: Fiter"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label
+                    for="inputLokasiAmbil"
+                    class="form-label small fw-semibold"
+                    >Lokasi / Catatan Pengambilan</label
+                  >
+                  <input
+                    type="text"
+                    id="inputLokasiAmbil"
+                    class="form-control form-control-sm"
+                    placeholder="Contoh: Kampus Serang / Rumah Suki man"
+                  />
+                </div>
+
+                <div class="border-top pt-3 mt-3">
+                  <div
+                    class="d-flex justify-content-between align-items-center mb-2 small text-muted"
+                  >
+                    <span>Total Item</span>
+                    <span id="totalQtyKeranjang">0 item</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-baseline mb-3"
+                  >
+                    <span class="fw-semibold">Total Pembayaran</span>
+                    <span
+                      id="totalKeranjangMenu"
+                      class="fw-bold fs-5 text-success"
+                      >Rp0</span
+                    >
+                  </div>
+                </div>
+
+                <div id="pesanCheckout" class="small mb-3"></div>
+
+                <div class="d-grid">
+                  <button
+                    type="submit"
+                    id="btnCheckout"
+                    class="btn btn-success fw-semibold py-2 rounded-pill"
+                  >
+                    Pesan Sekarang
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <script src="js/keranjang.js"></script>
+    <script src="js/keranjang.js"></script>
+    <script>
+      document.addEventListener("click", function (e) {
+        const btn = e.target.closest("#btnCheckout");
+        if (!btn) return;
+        e.preventDefault();
+        alert("Metode Pembayaran Berhasil");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu Makanan — LaperBox</title>
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body class="bg-light">
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm py-3"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold fs-4 m-0" href="index.html">
+            Laper<span class="text-warning">Box</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#menu-grid">Menu Makanan</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#partner-section">Mitra Dapur</a>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-warning fw-semibold">
+              <a href="keranjang.html" class="nav-link">Keranjang</a>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4"
+        >
+          <div>
+            <span class="badge text-bg-success mb-2">10 Menu Tersedia</span>
+            <h1 class="fw-bold mb-1">Menu Makanan Hari Ini</h1>
+            <p class="text-muted mb-0">
+              Pilih menu favoritmu dan selamatkan makanan layak konsumsi.
+            </p>
+          </div>
+        </div>
+
+        <div
+          id="menu-grid"
+          class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"
+        >
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/pisangHijau.jpg"
+                class="card-img-top"
+                alt="Pisang Ijo"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Pisang Ijo</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/pisangIjo.html" class="nav-link"
+                    >View Details</a
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/icetea.jpg"
+                class="card-img-top"
+                alt="Ice Tea"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Ice Tea</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/iceTea.html" class="nav-link">View Details</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/boba.jpg"
+                class="card-img-top"
+                alt="Brown Sugar Boba"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Brown Sugar</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/Brownsugar.html" class="nav-link"
+                    >View Details</a
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/nasiGoreng.jpg"
+                class="card-img-top"
+                alt="Nasi Goreng"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Nasi Goreng</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/nasiGoreng.html" class="nav-link"
+                    >View Details</a
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/mactha.jpg"
+                class="card-img-top"
+                alt="Matcha"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Matcha</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/mactha.html" class="nav-link">View Details</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/kueh.jpg"
+                class="card-img-top"
+                alt="Macaron"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Macaron</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/macron.html" class="nav-link">View Details</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/basreng.jpg"
+                class="card-img-top"
+                alt="Basreng Keriuk"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Basreng Keriuk</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/basreng.html" class="nav-link">View Details</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/tiramitsu.jpg"
+                class="card-img-top"
+                alt="Tiramisu"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Tiramisu</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/tiramitsu.html" class="nav-link"
+                    >View Details</a
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/baso.jpg"
+                class="card-img-top"
+                alt="Baso Merecon"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Baso Merecon</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/baso.html" class="nav-link">View Details</a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden"
+            >
+              <img
+                src="asset/ramen.jpg"
+                class="card-img-top"
+                alt="Ramen Ichiraku"
+                style="height: 190px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column p-3">
+                <h2 class="card-title h6 fw-bold mb-1">Ramen Ichiraku</h2>
+                <p class="card-text text-muted small mb-3">
+                  Lokasi: Rumah Suki man
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-semibold mt-auto align-self-start rounded-pill px-3"
+                >
+                  <a href="html/ramen.html" class="nav-link">View Details</a>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
